@@ -1,0 +1,6 @@
+{
+  "name": "Fergo",
+  "description": "Fergo: plataforma unificada de inteligencia artificial con enrutamiento inteligente, razonamiento profundo, búsqueda en vivo, mapas, voz en tiempo real, transcripción, estudio de audio y gestión de tareas.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
